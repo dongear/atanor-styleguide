@@ -51,12 +51,13 @@ h1 .type-vector{width:min(100%,520px);height:auto}
 .meta{color:var(--muted);font-size:12px}
 .alphabet .type-vector{height:35px;width:auto;max-width:100%;margin:12px 0}
 .alphabet .mono .type-vector{height:30px}
-.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:28px 0}
+.swatches{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:28px 0}
 .swatch{min-width:0}
 .swatch-color{height:clamp(95px,17vw,190px);border:1px solid var(--line)}
 .swatch-color.bg{background:var(--bg)}
 .swatch-color.lime{background:var(--lime)}
 .swatch-color.violet{background:var(--violet)}
+.swatch-color.violet-bright{background:#7839BC}
 .swatch-color.red{background:var(--red)}
 .swatch-color.white{background:var(--white)}
 .swatch-label{font-size:12px;margin:12px 0 2px}
